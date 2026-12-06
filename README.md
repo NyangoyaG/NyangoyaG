@@ -3,9 +3,6 @@
 ◈ **ICT Professional • IT Support • Networking • Cybersecurity • Linux • Automation • AI** ◈
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/geofrey-nyangoya/">
-    <img src="https://img.shields.io/badge/LinkedIn-Geofrey%20Nyangoya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
   <a href="https://github.com/NyangoyaG">
     <img src="https://img.shields.io/badge/GitHub-NyangoyaG-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
